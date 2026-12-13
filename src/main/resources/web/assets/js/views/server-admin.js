@@ -6,7 +6,6 @@
   } = window.Portal;
   const renderView = () => window.Portal.renderView();
 
-  /* 8. SERVER & BACKUPS */
   async function renderServer(root) {
     const [, bkp] = await Promise.all([
       api('/api/server/status'),
@@ -90,7 +89,6 @@
     });
   }
 
-  /* 9. AUDIT, ADMINS & SETTINGS */
   async function renderAdmin(root) {
     const [admins, settings, approvals, audit] = await Promise.all([
       api('/api/admins'),
