@@ -1,0 +1,15 @@
+{
+  "name": "PortalWeb",
+  "short_name": "PortalWeb",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0612",
+  "theme_color": "#110a1c",
+  "icons": [
+    {
+      "src": "/assets/portal-icon.webp",
+      "sizes": "any",
+      "type": "image/webp"
+    }
+  ]
+}
